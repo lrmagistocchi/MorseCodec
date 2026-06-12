@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "MorseCodec",
+    "slug": "morsecodec",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#1E3A8A" },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used to detect Morse code flashlight signals",
+        "NSMicrophoneUsageDescription": "Microphone is used to detect Morse code audio signals"
+      }
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#1E3A8A" },
+      "permissions": ["CAMERA", "RECORD_AUDIO", "FLASHLIGHT"]
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Allow MorseCodec to access your camera to detect Morse code signals." }],
+      ["expo-av", { "microphonePermission": "Allow MorseCodec to access your microphone to detect Morse code audio signals." }]
+    ]
+  }
+}

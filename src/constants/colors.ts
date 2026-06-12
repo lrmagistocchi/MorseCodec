@@ -1,0 +1,36 @@
+export const Colors = {
+  primary: '#1E3A8A',
+  accent: '#F59E0B',
+  success: '#10B981',
+  error: '#EF4444',
+  light: {
+    background: '#FFFFFF',
+    surface: '#F3F4F6',
+    surfaceVariant: '#E5E7EB',
+    text: '#111827',
+    textSecondary: '#6B7280',
+    textTertiary: '#9CA3AF',
+    border: '#D1D5DB',
+    tabBar: '#FFFFFF',
+    tabBarBorder: '#E5E7EB',
+    card: '#FFFFFF',
+    inputBackground: '#F9FAFB',
+    shadow: '#000000',
+  },
+  dark: {
+    background: '#0F172A',
+    surface: '#1E293B',
+    surfaceVariant: '#334155',
+    text: '#F1F5F9',
+    textSecondary: '#94A3B8',
+    textTertiary: '#64748B',
+    border: '#334155',
+    tabBar: '#1E293B',
+    tabBarBorder: '#334155',
+    card: '#1E293B',
+    inputBackground: '#0F172A',
+    shadow: '#000000',
+  },
+};
+
+export type ColorTheme = typeof Colors.light;
